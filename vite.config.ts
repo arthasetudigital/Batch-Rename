@@ -7,7 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
-    base: '/Batch-Rename/',
+    base: '/',
     plugins: [
       react(),
       tailwindcss(),
