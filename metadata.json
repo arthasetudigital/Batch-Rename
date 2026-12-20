@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Rename File",
+  "description": "Professional bulk file renaming tool with file-only multi-selection, live preview validation, undo/redo history, and flat ZIP output.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
